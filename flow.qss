@@ -1,0 +1,109 @@
+/* ============================================================
+   静默协议 SILENT PROTOCOL
+   ============================================================ */
+
+QWidget
+{
+    color: rgba(255, 255, 255, 0.92);
+}
+
+MainWindow
+{
+    background: transparent; 
+}
+
+QWidget#centralwidget
+{
+    background: rgba(10, 10, 10, 0.90);
+    border-radius: 16px;
+}
+
+QLabel#title
+{
+    background: transparent;
+    color: rgba(255, 255, 255, 0.95);
+}
+
+QFrame#line
+{
+    background: rgba(200, 255, 0, 0.95);
+    border: none;
+    min-height: 2px;
+    max-height: 2px;
+    margin: 0 2px;
+}
+
+QLabel#label_start_time,
+QLabel#label_end_time
+{
+    background: transparent;
+    color: rgba(255, 255, 255, 0.55);
+}
+
+QTimeEdit
+{
+    background: rgba(255, 255, 255, 0.04);
+    border: none;
+    border-bottom: 2px solid rgba(255, 255, 255, 0.12);
+    border-radius: 0;
+    padding: 1px 6px;
+    color: rgba(255, 255, 255, 0.92);
+    font-size: 16pt;
+    font-weight: normal;
+    selection-background-color: rgba(200, 255, 0, 0.30);
+    selection-color: #ffffff;
+}
+QTimeEdit:hover
+{
+    background: rgba(255, 255, 255, 0.06);
+    border-bottom: 2px solid rgba(200, 255, 0, 0.45);
+}
+QTimeEdit:focus
+{
+    background: rgba(255, 255, 255, 0.08);
+    border-bottom: 2px solid #ccff00;
+}
+
+QPushButton#enableBtn
+{
+    background: rgba(208, 255, 0, 0.8);
+    border-radius: 2px;
+    text-align: left;
+    color: #0a0a0a;
+    padding: 3px;
+    image-position: right center;
+    image: url(:/enable.svg);
+}
+QPushButton#enableBtn:hover
+{
+    background: #d9ff33;
+}
+QPushButton#enableBtn:pressed
+{
+    background: #aadd00;
+}
+QPushButton#enableBtn:disabled
+{
+    background: rgba(200, 255, 0, 0.20);
+}
+
+QToolButton#closeBtn
+{
+    background: transparent;
+    image: url(:/close.svg);
+    border: none;
+    border-radius: 10px;
+}
+QToolButton#closeBtn:hover
+{
+    background: rgba(30, 30, 30, 0.5);
+}
+QToolButton#closeBtn:pressed
+{
+   background: rgba(95, 30, 30, 0.5);
+}
+QToolButton#closeBtn:disabled
+{
+    background: transparent;
+    image: none;
+}
